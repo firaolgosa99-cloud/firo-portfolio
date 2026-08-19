@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firo | Personal Portfolio Website</title>
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Professional Page Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <p>Loading Firo's Portfolio...</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Firo<span>.</span></a>
+            
+            <!-- Live Digital Clock -->
+            <div id="digital-clock" class="digital-clock">00:00:00 AM</div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid me-fa-sun" id="theme-icon"></i>
+                </button>
+                <!-- Mobile Hamburger Menu Button -->
+                <button id="hamburger" aria-label="Open Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="greeting-badge">Welcome to my space</span>
+                <h1 class="hero-title">Hello, I'm <span class="highlight">Firo</span> 👋</h1>
+                <h2 class="hero-subtitle">Student | Future Developer</h2>
+                <p class="hero-description">
+                    Welcome to my official portfolio! I am a passionate student building my foundation in web development, modern technology, and digital creation. Explore my journey and projects below.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="profile-card">
+                    <img src="images/profile.jpg" alt="Firo Profile Picture" class="profile-img" id="profile-picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-card scroll-animate">
+                    <div class="about-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Student Journey</h3>
+                    <p>I am dedicated to continuous learning and expanding my technical skillset every day.</p>
+                </div>
+                <div class="about-card scroll-animate">
+                    <div class="about-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Coding & Development</h3>
+                    <p>Building clean, responsive, user-friendly websites using modern web languages.</p>
+                </div>
+                <div class="about-card scroll-animate">
+                    <div class="about-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>English & Communication</h3>
+                    <p>Strengthening global communication skills to collaborate effectively on global tech teams.</p>
+                </div>
+                <div class="about-card scroll-animate">
+                    <div class="about-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Computer & Tech Skills</h3>
+                    <p>Exploring hardware, software applications, operating systems, and computer fundamentals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-animate">
+                    <i class="fa-brands fa-html5 skill-icon html-icon"></i>
+                    <h3>HTML</h3>
+                    <p>Structuring semantic, accessible web pages.</p>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fa-brands fa-css3-alt skill-icon css-icon"></i>
+                    <h3>CSS</h3>
+                    <p>Styling web applications with modern responsive layouts.</p>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fa-brands fa-js skill-icon js-icon"></i>
+                    <h3>JavaScript</h3>
+                    <p>Adding dynamic interactivity and logic to the frontend.</p>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fa-solid fa-desktop skill-icon"></i>
+                    <h3>Computer Skills</h3>
+                    <p>Proficiency in file management, tools, and OS operations.</p>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fa-solid fa-comments skill-icon"></i>
+                    <h3>English</h3>
+                    <p>Strong verbal and written technical communication.</p>
+                </div>
+                <div class="skill-card scroll-animate">
+                    <i class="fa-solid fa-microchip skill-icon"></i>
+                    <h3>Technology</h3>
+                    <p>Adaptability to new digital tools, hardware, and software.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-animate">
+                    <div class="project-info">
+                        <div class="project-tag">IoT / Automation</div>
+                        <h3>Smart Home</h3>
+                        <p>An exploratory concept interface for controlling modern smart home automation systems remotely.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#contact" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-animate">
+                    <div class="project-info">
+                        <div class="project-tag">Web Development</div>
+                        <h3>Personal Website</h3>
+                        <p>A personal portfolio website built with clean, semantic HTML5, CSS3, and modern JavaScript.</p>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#home" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-animate">
+                    <div class="project-info">
+                        <div class="project-tag">Interactive / Game</div>
+                        <h3>Game Project</h3>
+                        <p>A fun browser-based interactive mini-game project focusing on DOM manipulation and timing logic.</p>
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>HTML Canvas</span>
+                        </div>
+                        <a href="#contact" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-animate">
+                    <div class="project-info">
+                        <div class="project-tag">Upcoming</div>
+                        <h3>Future Projects</h3>
+                        <p>Exciting new full-stack applications, API integrations, and experimental tools currently in development.</p>
+                        <div class="tech-stack">
+                            <span>Web Tech</span>
+                            <span>APIs</span>
+                        </div>
+                        <a href="#contact" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form scroll-animate">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+
+                <div class="social-contact-info scroll-animate">
+                    <h3>Connect With Me</h3>
+                    <p>Feel free to reach out across social platforms or drop a direct message!</p>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year"></span> Firo. All Rights Reserved.</p>
+            <p class="footer-subtext">Designed & Built with Passion</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+<img src="images/profile.jpg" alt="Profile Picture" class="profile-img">
